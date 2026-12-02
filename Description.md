@@ -78,16 +78,16 @@ The project is also supported by the <a href="https://www.sofinaboel.be/accueil/
 <div style="text-align: justify;">
   <ul>
     <li>
-      <a href="https://research.dial.uclouvain.be/entities/publication/5e67af17-4638-4532-80a0-77aa2810fca2"  target="_blank">Cerberus: Latency-Aware Scheduling with Graceful Degradation for Constrained Edge Infrastructures (SRDS 2026)</a>
+      <a href="https://research.dial.uclouvain.be/entities/publication/5e67af17-4638-4532-80a0-77aa2810fca2"  target="_blank">🏆 Cerberus: Latency-Aware Scheduling with Graceful Degradation for Constrained Edge Infrastructures (SRDS 2026).</a>
     </li>
     <li>
-      <a href="https://research.dial.uclouvain.be/entities/publication/8e45348e-3d71-4017-9ed0-aa55dee147a0"  target="_blank">Scylla: Scheduling Multiple Latency-Sensitive Applications in the Edge-Cloud Continuum (IWQoS 2026)</a>
+      <a href="https://researchportal.unamur.be/fr/publications/visualizing-the-evolution-of-data-access-in-microservices/" target="_blank">Visualizing the Evolution of Data Access in Microservices (VISSOFT 2026).</a>
     </li>
     <li>
-      <a href="https://researchportal.unamur.be/fr/publications/data-access-centered-understanding-of-microservices-architectures" target="_blank">Data Access-centered Understanding of Microservices Architectures (ICSA 2025)</a>
+      <a href="https://research.dial.uclouvain.be/entities/publication/8e45348e-3d71-4017-9ed0-aa55dee147a0"  target="_blank">Scylla: Scheduling Multiple Latency-Sensitive Applications in the Edge-Cloud Continuum (IWQoS 2026).</a>
     </li>
     <li>
-      <a href="https://researchportal.unamur.be/fr/publications/understanding-data-access-in-microservices-applications-using-int" target="_blank">Understanding Data Access in Microservices Applications Using Interactive Treemaps (ICPC 2025)</a>
+      <a href="https://researchportal.unamur.be/fr/publications/data-access-centered-understanding-of-microservices-architectures" target="_blank">Data Access-centered Understanding of Microservices Architectures (ICSA 2025).</a>
     </li>
   </ul>
 </div>
